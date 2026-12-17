@@ -1,0 +1,5 @@
+#!/bin/sh
+# Headless stand-in for xterm: upstream launch files use launch-prefix="xterm -e" for the
+# coxgraph server and pose-graph backend; run the command directly in this terminal.
+[ "$1" = "-e" ] && shift
+exec "$@"
